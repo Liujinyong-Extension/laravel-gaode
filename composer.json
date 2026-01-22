@@ -1,0 +1,16 @@
+{
+    "name": "liujinyong/gaode",
+    "autoload": {
+        "psr-4": {
+            "Liujinyong\\Gaode\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "KingCard",
+            "email": "893296814@qq.com"
+        }
+    ],
+    "require": {},
+    "license": "MIT"
+}
